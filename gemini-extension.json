@@ -1,0 +1,10 @@
+{
+  "name": "findmyflag",
+  "version": "1.0.0",
+  "description": "Identify unknown flags from images using FindMyFlag.",
+  "mcpServers": {
+    "findmyflag": {
+      "httpUrl": "https://mcp.findmyflag.com/mcp"
+    }
+  }
+}

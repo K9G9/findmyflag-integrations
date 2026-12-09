@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "findmyflag": {
+      "type": "http",
+      "url": "https://mcp.findmyflag.com/mcp"
+    }
+  }
+}
